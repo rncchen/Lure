@@ -1,0 +1,19 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+.vs/
+
+## Rider
+.idea/
+
+## Settings (runtime generated)
+settings.json
+
+## Claude Code
+.claude/
